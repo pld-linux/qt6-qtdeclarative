@@ -115,7 +115,7 @@
 
 Summary:	Qt6 Library
 Summary(pl.UTF-8):	Biblioteka Qt6
-Name:		qt6
+Name:		qt6-qtdeclarative
 Version:	6.12.1
 Release:	1
 License:	LGPL v3 or GPL v2 or GPL v3 or commercial
